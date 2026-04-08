@@ -28,6 +28,8 @@ public class BasicCalc {
 
         System.out.println(firstNumber + " * " + secondNumber + " = " + total);
 
+        myScanner.close();
+
 
 
 
